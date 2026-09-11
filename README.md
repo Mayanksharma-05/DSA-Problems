@@ -82,4 +82,8 @@ You can browse the repository, check individual problem solutions, and run them 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/mayanksharmagu/DSA-Problems/tree/main/1903-largest-odd-number-in-string/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/mayanksharmagu/DSA-Problems/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
