@@ -53,6 +53,7 @@ You can browse the repository, check individual problem solutions, and run them 
 | ------- | ------- |
 | [0001-two-sum](https://github.com/mayanksharmagu/DSA-Problems/tree/main/0001-two-sum/) | Easy |
 | [0455-assign-cookies](https://github.com/mayanksharmagu/DSA-Problems/tree/main/0455-assign-cookies/) | Easy |
+| [0724-find-pivot-index](https://github.com/mayanksharmagu/DSA-Problems/tree/main/0724-find-pivot-index/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -97,4 +98,8 @@ You can browse the repository, check individual problem solutions, and run them 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/mayanksharmagu/DSA-Problems/tree/main/0455-assign-cookies/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0724-find-pivot-index](https://github.com/mayanksharmagu/DSA-Problems/tree/main/0724-find-pivot-index/) | Easy |
 <!---LeetCode Topics End-->
